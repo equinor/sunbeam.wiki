@@ -1,1 +1,3 @@
-Welcome to the sunbeam wiki!
+Sunbeam Documentation
+
+[GroupTree](https://github.com/Statoil/sunbeam/wiki/GroupTree)
